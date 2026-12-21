@@ -1,0 +1,5 @@
+__pycache__/
+cmu/
+results3d/
+figs3d/
+*.pt
